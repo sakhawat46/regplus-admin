@@ -1,6 +1,6 @@
 {
   "name": "sneat-bootstrap-html-django-admin-template-free",
-  "description": "Most Powerful & Comprehensive Free Django Html Admin Dashboard Template built for developers! 🚀",
+  "description": "Most Powerful & Comprehensive Free Django Html Admin Dashboard Template built for developers! \ud83d\ude80",
   "license": "MIT",
   "version": "2.0.0",
   "author": {
@@ -28,16 +28,16 @@
     "freebies"
   ],
   "scripts": {
-    "build": "npx gulp build",
-    "build:js": "npx gulp build:js",
-    "build:css": "npx gulp build:css",
-    "build:fonts": "npx gulp build:fonts",
-    "build:copy": "npx gulp build:copy",
-    "build:prod": "npx gulp build --env=production",
-    "build:prod:js": "npx gulp build:js --env=production",
-    "build:prod:css": "npx gulp build:css --env=production",
-    "build:prod:fonts": "npx gulp build:fonts --env=production",
-    "build:prod:copy": "npx gulp build:copy --env=production",
+    "build": "node init && npx gulp build",
+    "build:js": "node init && npx gulp build:js",
+    "build:css": "node init && npx gulp build:css",
+    "build:fonts": "node init && npx gulp build:fonts",
+    "build:copy": "node init && npx gulp build:copy",
+    "build:prod": "node init && npx gulp build --env=production",
+    "build:prod:js": "node init && npx gulp build:js --env=production",
+    "build:prod:css": "node init && npx gulp build:css --env=production",
+    "build:prod:fonts": "node init && npx gulp build:fonts --env=production",
+    "build:prod:copy": "node init && npx gulp build:copy --env=production",
     "watch": "npx gulp watch",
     "serve": "npx gulp serve"
   },
